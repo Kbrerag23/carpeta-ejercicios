@@ -6,14 +6,11 @@
 
 > Autor: Adrian Garcia Cabrera
 
+Este repositorio contiene los ejercicios realizados durante las prácticas de Linux y comandos de red.Cada carpeta corresponde a un bloque de ejercicios:
 
-Este repositorio contiene los ejercicios realizados durante las prácticas de Linux y comandos de red.  
-Cada carpeta corresponde a un bloque de ejercicios:
-
-- **ejercicios-linux** → Ejercicios básicos de comandos Linux.  
-- **ejercicio-repaso-comandos-red** → Ejercicios de repaso sobre comandos de red.  
-- **ejercicio-forty** → Ejercicio Forty resuelto mediante comandos. 
-
+- **ejercicios-linux** → Ejercicios básicos de comandos Linux.
+- **ejercicio-repaso-comandos-red** → Ejercicios de repaso sobre comandos de red.
+- **ejercicio-forty** → Ejercicio Forty resuelto mediante comandos.
 
 ## 📂 Estructura de ramas
 
@@ -25,3 +22,5 @@ Cada bloque de ejercicios se desarrolla en una rama independiente y luego se fus
 
 ## 📸 Captura de Network Graph
 
+
+![](assets/20251104_115422_image.png)
